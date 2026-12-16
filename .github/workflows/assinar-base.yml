@@ -1,0 +1,29 @@
+name: FITOTOXICIDADE - assinar e verificar
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: assinatura-fito-main
+  cancel-in-progress: false
+jobs:
+  assinar:
+    if: github.ref == 'refs/heads/main' && github.actor == 'APU2027'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout somente leitura
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validar e assinar
+        env:
+          FITO_SIGNING_SCALAR: ${{ secrets.FITO_SIGNING_SCALAR }}
+        run: python3 scripts/assinar_github.py
+      - name: Exibir apenas resultados publicos para verificacao
+        run: |
+          printf 'FITO_PUBLIC_KEY_B64='
+          base64 -w 0 data/chave_publica.pem
+          printf '\nFITO_SIGNED_PACKAGE_B64='
+          base64 -w 0 data/fitotoxicidade.apu
+          printf '\n'
