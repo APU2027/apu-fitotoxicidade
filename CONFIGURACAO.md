@@ -1,31 +1,34 @@
-# APU PREDICT — FITOTOXICIDADE
+# APU PREDICT — FITOTOXICIDADE: assinatura digital ativada
 
-Base pública de conhecimento agronômico; não contém registros particulares de campo.
-A REV30 inclui 44 regras locais e contexto climático incremental. Não diagnostica a causa
-de sintomas nem autoriza aplicação. Não é modelo neural treinado.
+A base científica embarcada contém 44 orientações para investigação. O pacote
+inicial remoto v6 reproduz uma orientação que já existe na base local.
+Não é diagnóstico, recomendação de mistura, dose ou autorização para pulverizar.
 
-## Como ativar o feed autenticado
+## Status da ativação
 
-1. Em um computador com Python 3 e OpenSSL, execute `python publicar_fito.py init`.
-   Escolha senha forte para a chave privada criptografada. Ela fica FORA do repositório.
-2. Configure o sketch REV30 entregue em privado:
-   `python publicar_fito.py configure APU_PREDICT_1_0_REV30_FITOTOXICIDADE_32_TELAS.ino APU_PREDICT_1_0_REV30_FITO_CONFIGURADO.ino`.
-   Grave a versão configurada pelo Arduino IDE após compilar.
-3. Use `data/proposta_v6.json` como estrutura. Registre as fontes, escopo, identificadores,
-   revisão técnica por profissional e data, e aumente a versão a cada atualização.
-   Não assine uma proposta não revisada.
-4. `python publicar_fito.py sign data/proposta_v6.json data/fitotoxicidade.apu`.
-   O operador deve revisar e confirmar; a senha é pedida pelo OpenSSL.
-5. Publique o arquivo `data/fitotoxicidade.apu` e a proposta revisada no ramo main.
-   O ESP32 compara a versão, verifica HTTPS e assinatura ECDSA P-256/SHA-256 e só ativa
-   pacote novo após gravar a cópia local. Consulta diária, nova tentativa em 15 minutos.
-   O GitHub não pesquisa nem aprova artigos por conta própria: curadoria técnica é pré-requisito.
+- Chave de assinatura ECDSA P-256 protegida no cofre GitHub Actions, como segredo.
+- Chave pública: `data/chave_publica.pem`.
+- Pacote autenticado: `data/fitotoxicidade.apu`.
+- O INO privado atualizado inclui a chave pública. Após compilar e gravar,
+  o ESP32 consulta o arquivo uma vez ao dia e conserva a última versão válida.
+- Workflow de assinatura somente leitura e acionamento manual, sem permissão de
+  alterar o repositório. A publicação do resultado é uma etapa separada.
+- A coleta de novos estudos e sua validação agronômica não é automática.
 
-## Privacidade e limites
+## Atualizar conhecimento
 
-Nunca publique chave privada, senha, arquivos de firmware com coordenadas ou registros de talhão.
-O feed contém apenas dados agronômicos genéricos. Máximo 24 regras remotas, 3072 bytes de corpo.
-As 44 regras locais não podem ser removidas pelo feed. A base recebida é um conjunto completo
-das regras adicionais (mesmas regras anteriores devem permanecer no pacote sucessor).
-Se a verificação falhar, a base anterior permanece. Sem chave configurada, a base local funciona.
-A coleta NASA POWER e INMET é independente; dados climáticos não comprovam fitotoxicidade.
+1. Preparar uma versão superior à atual em `data/pacote_aprovado.json`.
+   Usar até 24 regras adicionais. Incluir fonte, referência e escopo.
+   A revisão técnica por profissional é obrigatória: preencher data, revisor
+   e status `approved`. Não declarar revisão que não ocorreu.
+2. Executar o workflow **FITOTOXICIDADE - assinar e verificar** no ramo main.
+3. Verificar o resultado e publicar apenas a chave pública e o pacote assinado
+   (dois resultados públicos do workflow). Essa etapa exige acesso autorizado
+   de escrita ao repositório e pode ser feita pela interface ou por assistente.
+4. O ESP32 verifica assinatura e versão antes de salvar em LittleFS. Falha
+   de rede, chave diferente ou conteúdo inválido preservam a base anterior.
+
+Os scripts antigos de geração local não são necessários para a chave atual.
+Não substitua o segredo de assinatura ou gere outra chave sem reconfigurar o firmware.
+Nunca publique chave privada, escalar privado, senha, token, firmware com coordenadas
+ou dados particulares de campo. Restrinja o acesso de escrita ao repositório.
