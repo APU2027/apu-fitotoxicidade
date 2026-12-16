@@ -1,0 +1,19 @@
+{
+  "version": 6,
+  "technical_review": {
+    "status": "pending",
+    "reviewer": "",
+    "date": ""
+  },
+  "rules": [
+    {
+      "id": "NOVO01",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "COMPARE SINTOMAS",
+      "b": "REGISTRE EVOLUCAO",
+      "reference": "Embrapa Documentos 13 (1985), PDF p. 6-8, 26-27. Exemplo de estrutura, revisao pendente.",
+      "scope": "Orientacao de investigacao; nao confirma agente causal."
+    }
+  ]
+}
