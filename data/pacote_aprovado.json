@@ -1,0 +1,18 @@
+{
+  "version": 6,
+  "technical_review": {
+    "status": "bootstrap_existing",
+    "note": "Ativação técnica: reprodução exata da orientação F14 já contida nas 44 regras embarcadas e aprovadas pelo usuário. Não é uma nova avaliação agronômica nem uma prescrição."
+  },
+  "rules": [
+    {
+      "id": "F14",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "COMPARE PLANTAS DA AREA",
+      "b": "REGISTRE AREA TESTEMUNHA",
+      "reference": "Embrapa Documentos 13 (1985), PDF p. 6-8.",
+      "scope": "Orientação de investigação. Diferenças observadas não demonstram causalidade."
+    }
+  ]
+}
