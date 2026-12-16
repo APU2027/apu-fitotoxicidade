@@ -1,0 +1,20 @@
+{
+  "schema": "APUAGROFIT1",
+  "version": 7,
+  "received_yyyymmdd": 20261216,
+  "formulated_rows": 282789,
+  "formulated_unique": 4454,
+  "technical_unique": 3085,
+  "technical_herbicide_unique": 1266,
+  "soy_unique": 2327,
+  "soy_herbicide_unique": 870,
+  "gm_soy_unique": 200,
+  "gm_soy_herbicide_unique": 200,
+  "soy_union_unique": 2345,
+  "soy_herbicide_union_unique": 888,
+  "soy_overlap": 182,
+  "soy_herbicide_overlap": 182,
+  "sha256_formulated_csv": "5f829ebc194c99ace08c6e61eaf941783872dc6d72b1d656b72d2083b77e186c",
+  "sha256_technical_csv": "2df24d6056dc43d3169e0ff45a097fb8d0902383a298c96715c9de904aa3ad88",
+  "sha256_compact_catalog": "eb166384db28cf51c7fe46ccc9f8f2fc02728357214f682011f5ea516ac59c92"
+}
