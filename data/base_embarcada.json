@@ -1,0 +1,916 @@
+{
+  "version": 5,
+  "status": "base de conhecimento embarcada; validacao agronomica de novos pacotes pendente",
+  "documents": [
+    {
+      "id": "CT94",
+      "ano": 2022,
+      "publicacao": "Embrapa, Circular Tecnica 94",
+      "escopo": "Recomendacoes para o Sealba (Sergipe, Alagoas e Bahia); a aplicabilidade no Parana precisa ser confirmada.",
+      "paginas_pdf": 74
+    },
+    {
+      "id": "BPD32",
+      "ano": 2024,
+      "publicacao": "Embrapa Soja, Boletim de Pesquisa e Desenvolvimento 32",
+      "escopo": "Experimento em Londrina, PR, com deriva simulada de dicamba em soja suscetivel, cultivar BRS 543 RR, estagios V3/V4 e R1/R2.",
+      "paginas_pdf": 11
+    },
+    {
+      "id": "DOC13",
+      "ano": 1985,
+      "publicacao": "Embrapa, Documentos 13",
+      "escopo": "Manual historico de sintomas e diagnose de fitotoxicidade; nao e fonte de registro, bula ou recomendacao atual de defensivos.",
+      "paginas_pdf": 31
+    }
+  ],
+  "rules": [
+    {
+      "id": "C01",
+      "tema": "Clima",
+      "modo": "automatico_exibicao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        6
+      ],
+      "base": "Condicoes ambientais interferem na resposta da soja a herbicidas.",
+      "mensagens_tft": [
+        "ACOMPANHE TEMP. E UMIDADE",
+        "CONFIRME NO CAMPO"
+      ],
+      "entradas": [
+        "temperatura",
+        "umidade"
+      ],
+      "limite": "Sem autorizacao de aplicacao."
+    },
+    {
+      "id": "C02",
+      "tema": "Deriva",
+      "modo": "automatico_triagem",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        32,
+        33,
+        35
+      ],
+      "base": "Vento e residuos em equipamentos merecem atencao devido a possibilidade de fitointoxicacao.",
+      "mensagens_tft": [
+        "VERIFIQUE VENTO E RAJADAS",
+        "CONFIRME CONDICAO LOCAL"
+      ],
+      "entradas": [
+        "vento",
+        "rajadas"
+      ],
+      "limite": "Nao estima ocorrencia real de deriva; sem um limite local/rotulo validado nao classifica como seguro."
+    },
+    {
+      "id": "C03",
+      "tema": "Solo",
+      "modo": "automatico_exibicao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        62,
+        63,
+        65
+      ],
+      "base": "Deficiencia hidrica e periodos prolongados de encharcamento sao aspectos importantes para monitoramento de doencas radiculares e do solo.",
+      "mensagens_tft": [
+        "MONITORE UMIDADE DO SOLO",
+        "CONFIRME NO TALHAO"
+      ],
+      "entradas": [
+        "umidade do solo modelada",
+        "chuva prevista",
+        "historico de chuva"
+      ],
+      "limite": "Nao diagnostica deficit/encharcamento sem propriedade hidrica do solo e observacao."
+    },
+    {
+      "id": "D01",
+      "tema": "Ferrugem",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        63,
+        64,
+        65
+      ],
+      "base": "Monitoramento desde o inicio da cultura e intensificacao conforme o fechamento das entrelinhas; examinar as folhas inferiores.",
+      "mensagens_tft": [
+        "FERRUGEM: INSPECIONAR",
+        "OBSERVE FOLHAS DO BAIXEIRO"
+      ],
+      "limite": "Sem confirmacao de focos, molhamento foliar ou modelo validado nao calcula risco de infeccao."
+    },
+    {
+      "id": "D02",
+      "tema": "Doencas",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        56,
+        57
+      ],
+      "base": "Planejamento e monitoramento do ambiente, focos e cultivar sao essenciais.",
+      "mensagens_tft": [
+        "MONITORE FOCOS DE DOENCA",
+        "REGISTRE ESTAGIO DA SOJA"
+      ],
+      "limite": "Nao prescreve fungicida ou reaplicacao."
+    },
+    {
+      "id": "P01",
+      "tema": "Lagartas",
+      "modo": "campo_obrigatorio",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        53,
+        54
+      ],
+      "base": "Amostragem de insetos e danos por talhao, combinada com estagio fenologico, fundamenta o MIP.",
+      "mensagens_tft": [
+        "LAGARTAS: AMOSTRAR",
+        "REGISTRE CONTAGEM E DANO"
+      ],
+      "entradas_manuais": [
+        "contagem de lagartas",
+        "especie",
+        "desfolha",
+        "estagio fenologico"
+      ],
+      "limite": "Sem contagem de campo: nao determina infestacao."
+    },
+    {
+      "id": "P02",
+      "tema": "Percevejos",
+      "modo": "campo_obrigatorio",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        53,
+        55
+      ],
+      "base": "A avaliacao deve considerar amostragem, estagio da soja e finalidade da lavoura.",
+      "mensagens_tft": [
+        "PERCEVEJOS: AMOSTRAR",
+        "CONFIRME FASE DA CULTURA"
+      ],
+      "entradas_manuais": [
+        "contagem",
+        "estagio fenologico",
+        "graos ou sementes"
+      ],
+      "limite": "Nao indica inseticida nem dose."
+    },
+    {
+      "id": "F01",
+      "tema": "Fitotoxicidade",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        6,
+        7,
+        26
+      ],
+      "base": "Danos de herbicidas podem ser confundidos com doencas, insetos, clima e desequilibrios nutricionais.",
+      "mensagens_tft": [
+        "FITOTOXICIDADE: INVESTIGAR",
+        "SINTOMAS NAO SAO DIAGNOSE"
+      ],
+      "entradas_manuais": [
+        "sintomas",
+        "historico de aplicacoes",
+        "fotos",
+        "analise de campo"
+      ]
+    },
+    {
+      "id": "F02",
+      "tema": "Deriva",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        6,
+        7
+      ],
+      "base": "Investigar padroes espaciais, bordas, areas adjacentes e historico do tratamento.",
+      "mensagens_tft": [
+        "INSPECIONE AS BORDAS",
+        "REGISTRE OCORRENCIAS"
+      ],
+      "limite": "A presenca de sintomas na borda nao confirma deriva."
+    },
+    {
+      "id": "F03",
+      "tema": "Dicamba",
+      "modo": "conhecimento_contextual",
+      "fonte": "BPD32",
+      "paginas_pdf": [
+        1,
+        2,
+        3,
+        10
+      ],
+      "base": "No experimento com soja suscetivel, a exposicao na fase R1 demonstrou menor potencial de recuperacao que a fase V3.",
+      "mensagens_tft": [
+        "DICAMBA: ATENCAO A DERIVA",
+        "CONFIRME FASE E CULTIVAR"
+      ],
+      "entradas_manuais": [
+        "cultivar",
+        "estagio fenologico",
+        "exposicao confirmada"
+      ],
+      "limite": "Resultado experimental nao autoriza aplicacao, nao estima dose ou perda real."
+    },
+    {
+      "id": "F04",
+      "tema": "Registro de tratamentos",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        5,
+        6,
+        7
+      ],
+      "base": "Condicoes meteorologicas, datas, cultivar, equipamento e historico sao relevantes a investigacao.",
+      "mensagens_tft": [
+        "REGISTRE DATA E CLIMA",
+        "CONSULTE O AGRONOMO"
+      ]
+    },
+    {
+      "id": "Q01",
+      "tema": "Qualidade dos dados",
+      "modo": "automatico_guardrail",
+      "fonte": "IMPLEMENTACAO",
+      "base": "Nao converter ausencia de dados ou informacao antiga em avaliacao favoravel.",
+      "mensagens_tft": [
+        "SEM DADOS ATUAIS",
+        "VERIFIQUE NO CAMPO"
+      ],
+      "limite": "Exibir fonte/data/hora; manter cache identificado como salvo ou antigo."
+    },
+    {
+      "id": "I01",
+      "tema": "Aviso meteorologico vigente",
+      "modo": "automatico_contexto",
+      "fonte": "INMET",
+      "base": "Usar evento e nivel apenas quando a fonte estiver atualizada e o aviso for vigente para o municipio.",
+      "mensagens_tft": [
+        "INMET: AVISO VIGENTE",
+        "CONFIRME EVENTO LOCAL"
+      ],
+      "limite": "Aviso meteorologico nao confirma dano por herbicida nem exposicao."
+    },
+    {
+      "id": "I02",
+      "tema": "Qualidade do aviso",
+      "modo": "automatico_guardrail",
+      "fonte": "INMET",
+      "base": "Distinguir aviso vigente, nenhum aviso recebido e dados nao confirmados.",
+      "mensagens_tft": [
+        "INMET: SEM DADOS ATUAIS",
+        "VERIFIQUE FONTE OFICIAL"
+      ],
+      "limite": "Ausencia de aviso no feed nao equivale a ausencia de risco."
+    },
+    {
+      "id": "M01",
+      "tema": "Consulta de registro",
+      "modo": "automatico_contexto",
+      "fonte": "AGROFIT",
+      "base": "A base resumida informa contagem e exemplos; orientar verificacao da bula vigente e dos registros oficiais.",
+      "mensagens_tft": [
+        "AGROFIT: CONFIRA A BULA",
+        "VERIFIQUE CULTIVAR"
+      ],
+      "limite": "Nao prescreve ingredientes, misturas, doses, definicoes de seguranca ou autorizacao de aplicacao."
+    },
+    {
+      "id": "M02",
+      "tema": "Qualidade cadastral",
+      "modo": "automatico_guardrail",
+      "fonte": "AGROFIT",
+      "base": "Mostrar se a base agregada e atualizada, salva, local ou antiga, sem assumir que um produto esteja registrado.",
+      "mensagens_tft": [
+        "MAPA: BASE A VERIFICAR",
+        "CONSULTE CADASTRO OFICIAL"
+      ],
+      "limite": "Nao converter disponibilidade da base em recomendacao de uso."
+    },
+    {
+      "id": "F05",
+      "tema": "Seletividade da cultivar",
+      "modo": "campo_obrigatorio",
+      "fonte": "DOC13; BPD32; CAP2",
+      "base": "Resposta varia com cultivar, estagio e exposicao; identificar material e produto.",
+      "mensagens_tft": [
+        "CONFIRME CULTIVAR E FASE",
+        "SELETIVIDADE A VERIFICAR"
+      ],
+      "limite": "Nao presume tolerancia nem lista produtos seguros.",
+      "entradas_manuais": [
+        "cultivar",
+        "estagio",
+        "produto"
+      ]
+    },
+    {
+      "id": "F06",
+      "tema": "Misturas e adjuvantes",
+      "modo": "campo_obrigatorio",
+      "fonte": "DOC13; CAP1; CAP2",
+      "base": "Misturas e adjuvantes podem alterar resposta e seletividade; registrar componentes e consultar a orientacao vigente.",
+      "mensagens_tft": [
+        "MISTURA: VERIFIQUE A BULA",
+        "NAO ASSUMA COMPATIBILIDADE"
+      ],
+      "limite": "Nao indica receitas, doses, ordem de mistura ou compatibilidade automatica.",
+      "entradas_manuais": [
+        "produtos",
+        "formulacoes",
+        "adjuvantes",
+        "historico"
+      ]
+    },
+    {
+      "id": "F07",
+      "tema": "Sobreposicao de aplicacoes",
+      "modo": "campo_obrigatorio",
+      "fonte": "DOC13; CAP1",
+      "base": "Sobreposicao e regulagem inadequada podem contribuir para danos; examinar faixas e manobras.",
+      "mensagens_tft": [
+        "VERIFIQUE SOBREPOSICAO",
+        "REGISTRE PADRAO DE DANOS"
+      ],
+      "limite": "Nao confirma exposicao por aspecto visual."
+    },
+    {
+      "id": "F08",
+      "tema": "Herbicidas residuais e solo",
+      "modo": "automatico_contexto",
+      "fonte": "DOC13; CT94; CAP1; WCJ2024",
+      "base": "Contextualizar chuva, umidade, textura, materia organica e historico do produto na investigacao de residuais.",
+      "mensagens_tft": [
+        "RESIDUAIS: AVALIE O SOLO",
+        "ANALISE CHUVA E HISTORICO"
+      ],
+      "limite": "Nao estima movimentacao, persistencia ou risco quantitativo sem dados locais.",
+      "entradas": [
+        "chuva NASA POWER",
+        "umidade relativa superficial NASA POWER"
+      ],
+      "entradas_manuais": [
+        "textura",
+        "materia organica",
+        "produto",
+        "historico"
+      ]
+    },
+    {
+      "id": "F09",
+      "tema": "Estudo de residuais",
+      "modo": "conhecimento_contextual",
+      "fonte": "WCJ2024",
+      "base": "Seletividade precisa ser avaliada para o contexto experimental especifico.",
+      "mensagens_tft": [
+        "RESIDUAL: AVALIE CONTEXTO",
+        "RESULTADO NAO E REGRA"
+      ],
+      "limite": "Nao codifica produtos, doses ou permissao de aplicacao de ensaio do Cerrado."
+    },
+    {
+      "id": "F10",
+      "tema": "Estresse termico e hidrico",
+      "modo": "automatico_contexto",
+      "fonte": "DOC13; CAP2; EMB161",
+      "base": "Comparar temperatura, chuva, umidade e historico NASA para indicar aspectos a investigar.",
+      "mensagens_tft": [
+        "AVALIE ESTRESSE DA SOJA",
+        "CONFIRME NO CAMPO"
+      ],
+      "limite": "Nao confirma estresse ou fitotoxicidade sem avaliacao da planta."
+    },
+    {
+      "id": "T01",
+      "tema": "Temperatura foliar",
+      "modo": "sensor_futuro_nao_ativo",
+      "fonte": "EMB161; EMB269; CAP3",
+      "base": "Temperatura da folha pode auxiliar na investigacao da condicao hidrica, com ambiente e referencia adequados.",
+      "mensagens_tft": [
+        "SENSOR FOLIAR: PENDENTE",
+        "SEM MEDICAO FOLIAR LOCAL"
+      ],
+      "limite": "Temperatura de superficie NASA nao substitui folha. Sensor ausente na REV29."
+    },
+    {
+      "id": "T02",
+      "tema": "Qualidade da termometria IR",
+      "modo": "sensor_futuro_nao_ativo",
+      "fonte": "MLX90614; EMB269; CAP3",
+      "base": "Campo de visao depende do sensor, pode incluir solo; montagem, emissividade e calibracao precisam ser verificadas.",
+      "mensagens_tft": [
+        "VALIDE CAMPO DE VISAO",
+        "CONFIRA A CALIBRACAO"
+      ],
+      "limite": "Nao define ligacao, emissividade fixa nem distancia sem modelo e validacao."
+    },
+    {
+      "id": "Q02",
+      "tema": "Triagem preventiva",
+      "modo": "automatico_guardrail",
+      "fonte": "CAP1; CAP2; IMPLEMENTACAO",
+      "base": "Avaliar somente criterios efetivamente verificados; requisito critico ausente ou suspeita relevante exige verificacao humana.",
+      "mensagens_tft": [
+        "ATENCAO: INVESTIGAR",
+        "NAO LIBERAR APLICACAO"
+      ],
+      "limite": "BAIXO nao equivale a ausencia de risco; nunca autorizar aplicacao automaticamente."
+    },
+    {
+      "id": "F11",
+      "tema": "Historico de rotacao e uso da area",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        33
+      ],
+      "base": "Investigar herbicidas residuais de ciclos anteriores, inclusive areas que eram pastagens; sensibilidade da soja pode tornar residuos relevantes.",
+      "mensagens_tft": [
+        "INVESTIGUE USO ANTERIOR",
+        "RESIDUOS: VERIFIQUE SOLO"
+      ],
+      "entradas_manuais": [
+        "historico da area",
+        "produto",
+        "data de uso",
+        "analise de residuos"
+      ],
+      "limite": "Nao estima persistencia, intervalo de plantio ou seguranca."
+    },
+    {
+      "id": "F12",
+      "tema": "Contaminacao cruzada",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        33,
+        35,
+        44
+      ],
+      "base": "Residuos do equipamento usado em outras culturas podem causar danos a soja; a publicacao ilustra deformacao apos contaminacao do tanque.",
+      "mensagens_tft": [
+        "VERIFIQUE O PULVERIZADOR",
+        "REVISE HISTORICO DO TANQUE"
+      ],
+      "entradas_manuais": [
+        "historico de equipamento",
+        "registro de limpeza",
+        "produtos anteriores"
+      ],
+      "limite": "Solicitar verificacao tecnica; nao confirma contaminacao ou orienta procedimento de descontaminacao."
+    },
+    {
+      "id": "F13",
+      "tema": "Repeticao e replantio",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        5,
+        6
+      ],
+      "base": "Novo tratamento ou replantio em area previamente tratada pode ampliar exposicao e danos.",
+      "mensagens_tft": [
+        "REVISE APLICACAO ANTERIOR",
+        "REPLANTIO: AVALIE RESIDUO"
+      ],
+      "entradas_manuais": [
+        "tratamentos anteriores",
+        "replantio",
+        "produto e bula"
+      ],
+      "limite": "Nao recomenda reaplicacao nem intervalo."
+    },
+    {
+      "id": "F14",
+      "tema": "Amostra de referencia",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        6,
+        7,
+        8
+      ],
+      "base": "Comparar plantas afetadas com plantas de estado e contexto comparaveis, inclusive areas adjacentes nao tratadas quando existentes. Documentar diferencas.",
+      "mensagens_tft": [
+        "COMPARE PLANTAS DA AREA",
+        "REGISTRE AREA TESTEMUNHA"
+      ],
+      "entradas_manuais": [
+        "observacoes comparaveis",
+        "mapa do talhao",
+        "fotos"
+      ],
+      "limite": "Diferenca observada nao comprova causalidade."
+    },
+    {
+      "id": "F15",
+      "tema": "Estande e emergencia",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        9,
+        10,
+        11
+      ],
+      "base": "Atraso de emergencia, falhas no estande, folhas malformadas e atrofia podem acompanhar exposicoes a certos herbicidas; investigar causas alternativas.",
+      "mensagens_tft": [
+        "AVALIE FALHAS NO ESTANDE",
+        "OBSERVE A EMERGENCIA"
+      ],
+      "entradas_manuais": [
+        "estande",
+        "fase",
+        "sementes",
+        "historico"
+      ],
+      "limite": "Sintomas inespecificos; sem classificacao por ingrediente."
+    },
+    {
+      "id": "F16",
+      "tema": "Raizes e hipocotilo",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        10,
+        24
+      ],
+      "base": "Raizes encurtadas ou engrossadas, hipocotilo alterado e crescimento limitado sao sinais a documentar na investigacao.",
+      "mensagens_tft": [
+        "INSPECIONE AS RAIZES",
+        "REGISTRE DEFORMACOES"
+      ],
+      "entradas_manuais": [
+        "raizes",
+        "hipocotilo",
+        "solo",
+        "historico"
+      ],
+      "limite": "Nao identifica agente causal pela aparencia."
+    },
+    {
+      "id": "F17",
+      "tema": "Clorose e perda de pigmento",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        25
+      ],
+      "base": "Amarelecimento, descoloracao ou clorose podem ter origens distintas; documentar idade da folha, distribuicao em nervuras e limbo e evolucao.",
+      "mensagens_tft": [
+        "CLOROSE: INVESTIGUE CAUSA",
+        "OBSERVE FOLHAS E NERVURAS"
+      ],
+      "entradas_manuais": [
+        "fotos",
+        "idade da folha",
+        "evolucao",
+        "historico"
+      ],
+      "limite": "Nao diagnostica mecanismo de acao nem deficiencia."
+    },
+    {
+      "id": "F18",
+      "tema": "Necrose foliar",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        13,
+        14,
+        15,
+        16,
+        19,
+        20,
+        22
+      ],
+      "base": "Necrose e manchas podem surgir em diferentes situacoes de exposicao; observar se sao localizadas ou progressivas e comparar outros sinais.",
+      "mensagens_tft": [
+        "NECROSE: INSPECIONE",
+        "REGISTRE MANCHAS E DANOS"
+      ],
+      "entradas_manuais": [
+        "fotos",
+        "padrao",
+        "evolucao"
+      ],
+      "limite": "Tambem pode ser doenca ou outro estresse."
+    },
+    {
+      "id": "F19",
+      "tema": "Deformacoes de folhas e haste",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13; CT94",
+      "paginas_pdf": {
+        "DOC13": [
+          9,
+          11,
+          16,
+          18,
+          24
+        ],
+        "CT94": [
+          35
+        ]
+      },
+      "base": "Enrugamento, epinastia, retorcimento de haste e alteracao do crescimento de folhas novas sao pistas de investigacao, nao prova de exposicao.",
+      "mensagens_tft": [
+        "OBSERVE FOLHAS NOVAS",
+        "REGISTRE HASTES E FORMATOS"
+      ],
+      "entradas_manuais": [
+        "fotos",
+        "estagio",
+        "historico de exposicao"
+      ],
+      "limite": "Nao associar sintomas a um unico herbicida."
+    },
+    {
+      "id": "F20",
+      "tema": "Evolucao temporal",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "BPD32",
+      "paginas_pdf": [
+        1,
+        3,
+        4,
+        5,
+        10
+      ],
+      "base": "No ensaio de deriva simulada, a comparacao do dano visual mudou entre avaliacoes; uma observacao isolada nao representa recuperacao futura.",
+      "mensagens_tft": [
+        "ACOMPANHE EVOLUCAO",
+        "COMPARE REGISTROS NO TEMPO"
+      ],
+      "entradas_manuais": [
+        "datas",
+        "observacoes consecutivas",
+        "cultivar",
+        "estagio"
+      ],
+      "limite": "Nao estima recuperacao ou rendimento automaticamente."
+    },
+    {
+      "id": "F21",
+      "tema": "Componente reprodutivo",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "BPD32",
+      "paginas_pdf": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "base": "A exposicao experimental alterou crescimento do caule, ramificacao e componentes reprodutivos. A intensidade e a fase foram relevantes.",
+      "mensagens_tft": [
+        "OBSERVE HASTES E VAGENS",
+        "REGISTRE FASE DA CULTURA"
+      ],
+      "entradas_manuais": [
+        "estagio",
+        "caule",
+        "ramificacao",
+        "vagens",
+        "exposicao"
+      ],
+      "limite": "Nao calcula perdas de produtividade nem expoe doses do ensaio."
+    },
+    {
+      "id": "F22",
+      "tema": "Analise de residuos",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13",
+      "paginas_pdf": [
+        6,
+        7
+      ],
+      "base": "Quando necessario, analise profissional de residuos ou bioensaio podem contribuir para investigar a origem de sintomas.",
+      "mensagens_tft": [
+        "RESIDUOS: CONSULTE TECNICO",
+        "DOCUMENTE OCORRENCIA"
+      ],
+      "entradas_manuais": [
+        "historico",
+        "amostras",
+        "avaliacao profissional"
+      ],
+      "limite": "Nao realiza teste, laudo ou identificacao automatica."
+    },
+    {
+      "id": "N01",
+      "tema": "Nutricao e diagnosis diferencial",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "DOC13; CT94",
+      "paginas_pdf": {
+        "DOC13": [
+          26,
+          27
+        ],
+        "CT94": [
+          20,
+          21,
+          24,
+          26,
+          27
+        ]
+      },
+      "base": "Carencias e excessos de nutrientes podem gerar sintomas semelhantes a fitotoxicidade; desbalanco entre K, Ca e Mg interfere na absorcao.",
+      "mensagens_tft": [
+        "AVALIE NUTRICAO DA SOJA",
+        "CONFIRA ANALISE DE SOLO"
+      ],
+      "entradas_manuais": [
+        "analise de solo",
+        "analise foliar",
+        "adubacao",
+        "fotos"
+      ],
+      "limite": "Nao recomenda fertilizante ou diagnostica carencia."
+    },
+    {
+      "id": "N02",
+      "tema": "Tratamento de sementes",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "base": "Excesso de cobalto aplicado a semente foi associado a sintomas de carencia de ferro em folhas unifolioladas; investigar tratamento, cultivar e evolucao.",
+      "mensagens_tft": [
+        "REVISE TRATO DE SEMENTES",
+        "OBSERVE FOLHA INICIAL"
+      ],
+      "entradas_manuais": [
+        "tratamento de sementes",
+        "cultivar",
+        "evolucao"
+      ],
+      "limite": "Exemplo da publicacao; sem dose ou recomendacao de micronutrientes."
+    },
+    {
+      "id": "N03",
+      "tema": "Vigor de sementes",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        16,
+        17,
+        18
+      ],
+      "base": "A qualidade fisiologica das sementes pode causar diferencas no estande mesmo com semeadura comparavel.",
+      "mensagens_tft": [
+        "CONFIRA VIGOR DA SEMENTE",
+        "AVALIE FALHAS NO PLANTIO"
+      ],
+      "entradas_manuais": [
+        "lote",
+        "teste de germinacao e vigor",
+        "semeadura",
+        "estande"
+      ],
+      "limite": "Nao atribuir falha inicial a herbicida sem investigar."
+    },
+    {
+      "id": "S01",
+      "tema": "Drenagem e compactacao",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        16,
+        17,
+        56,
+        65,
+        69,
+        70
+      ],
+      "base": "Relevo, infiltracao, compactacao e encharcamento podem limitar raizes e crescimento e produzir folhas deformadas.",
+      "mensagens_tft": [
+        "INVESTIGUE DRENAGEM",
+        "CONFIRME SOLO NO TALHAO"
+      ],
+      "entradas_manuais": [
+        "drenagem",
+        "relevo",
+        "compactacao",
+        "observacao de campo"
+      ],
+      "limite": "Dados remotos nao identificam compactacao, encharcamento ou causa."
+    },
+    {
+      "id": "D03",
+      "tema": "Doencas com sintomas similares",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94; DOC13",
+      "paginas_pdf": {
+        "CT94": [
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66
+        ],
+        "DOC13": [
+          6,
+          26,
+          27
+        ]
+      },
+      "base": "Cloroses, manchas, necrose, desfolha, murcha e crescimento reduzido podem ter origem fitossanitaria; investigar folhas, hastes, raizes e sinais de patogenos.",
+      "mensagens_tft": [
+        "DIFERENCIE OUTRAS CAUSAS",
+        "INVESTIGUE DOENCAS"
+      ],
+      "entradas_manuais": [
+        "fotos",
+        "distribuicao de sintomas",
+        "amostras",
+        "avaliacao profissional"
+      ],
+      "limite": "Nao identifica patogeno ou prescreve controle."
+    },
+    {
+      "id": "S02",
+      "tema": "Competicao de plantas daninhas",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "base": "Competicao por luz, agua e nutrientes pode comprometer vigor; intensidade depende da comunidade infestante, cultivar e ambiente.",
+      "mensagens_tft": [
+        "AVALIE COMPETICAO NA SOJA",
+        "INSPECIONE INFESTACAO"
+      ],
+      "entradas_manuais": [
+        "plantas daninhas",
+        "estagio",
+        "densidade",
+        "vigor"
+      ],
+      "limite": "Nao indica herbicida ou periodo de controle."
+    },
+    {
+      "id": "F23",
+      "tema": "Culturas e tecnologias vizinhas",
+      "modo": "orientacao_de_inspecao",
+      "fonte": "CT94",
+      "paginas_pdf": [
+        7,
+        8,
+        32,
+        33,
+        34,
+        44
+      ],
+      "base": "Tecnologia de tolerancia e materiais vizinhos podem diferir; verificar identificacao das cultivares e historico de tratamentos antes de avaliar exposicao.",
+      "mensagens_tft": [
+        "CONFIRA CULTURAS VIZINHAS",
+        "VERIFIQUE A TECNOLOGIA"
+      ],
+      "entradas_manuais": [
+        "cultivares",
+        "tecnologia",
+        "culturas vizinhas",
+        "historico"
+      ],
+      "limite": "Nao presume tolerancia por nome abreviado ou tipo de material."
+    }
+  ],
+  "limitations": [
+    "Material historico/regional nao e recomendacao vigente.",
+    "Nao diagnostica fitotoxicidade, nao autoriza aplicacao, nao indica doses.",
+    "Registros locais privados nao pertencem ao repositorio."
+  ]
+}
