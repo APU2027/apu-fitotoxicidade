@@ -1,9 +1,8 @@
 {
-  "version": 8,
+  "version": 9,
   "technical_review": {
     "status": "personal_informational",
-    "note": "Uso pessoal informativo autorizado pelo proprietário do projeto. Sem revisão profissional, sem diagnóstico, dose, mistura, prescrição ou autorização de pulverização. Somente o conjunto V8 fixo de observações e conferências cadastrais.",
-    "date": "2026-12-20"
+    "note": "Autorizacao do proprietario em 20/12/2026 para uso pessoal informativo; nao houve revisao agronomica profissional. Somente observacoes de campo e consulta cadastral, sem diagnostico, dose, produto recomendado, tratamento ou autorizacao de operacao."
   },
   "rules": [
     {
@@ -25,24 +24,6 @@
       "scope": "Investigar disponibilidade hídrica no estágio reprodutivo; não infere perda."
     },
     {
-      "id": "V8-02",
-      "topic": 1,
-      "source": "EMBRAPA TEMPERATURA",
-      "a": "SOJA: CALOR NA EMERGENCIA",
-      "b": "OBSERVE PLANTAS TOMBADAS",
-      "reference": "Embrapa Soja, Ageitec — Temperatura (2021). https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/temperatura",
-      "scope": "Investigar condição térmica e sintomas; confirmar outras causas."
-    },
-    {
-      "id": "V8-03",
-      "topic": 1,
-      "source": "EMBRAPA TEMPERATURA",
-      "a": "SOJA: MATURACAO UMIDA",
-      "b": "OBSERVE RETENCAO FOLIAR",
-      "reference": "Embrapa Soja, Ageitec — Temperatura (2021). https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/temperatura",
-      "scope": "Registro de sinais e condições meteorológicas, sem determinar colheita."
-    },
-    {
       "id": "V8-04",
       "topic": 1,
       "source": "EMBRAPA SOJA 2019",
@@ -50,15 +31,6 @@
       "b": "REGISTRE O MOLHAMENTO",
       "reference": "Oliveira et al. (ed.), Soja: o produtor pergunta, a Embrapa responde. 2019, perguntas 325–326, p. 193. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1118408/2/500PERGUNTASSojaed012019.pdf#page=194",
       "scope": "Observação de molhamento real em campo; não calcula risco de ferrugem."
-    },
-    {
-      "id": "V8-05",
-      "topic": 1,
-      "source": "EMBRAPA AGUA",
-      "a": "SOJA: ESTRESSE HIDRICO",
-      "b": "REGISTRE A FASE CULTURAL",
-      "reference": "Embrapa Soja, Ageitec — Sintomas de falta de água (2021). https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/agua/sintomas-de-falta-de-agua",
-      "scope": "Relacionar observações à fase, intensidade e duração do estresse."
     },
     {
       "id": "V8-06",
@@ -79,24 +51,6 @@
       "scope": "Investigação contextual, não atribui causalidade a um produto."
     },
     {
-      "id": "V8-08",
-      "topic": 2,
-      "source": "EMBRAPA HERBICIDAS",
-      "a": "UMIDADE E TEMPERATURA",
-      "b": "REGISTRE DURANTE OPERACAO",
-      "reference": "Embrapa, Como funcionam os herbicidas, seção sobre deriva e condições meteorológicas, página 139 do PDF. https://www.embrapa.br/documents/1355291/12492345/Como%2Bfuncionam%2Bos%2Bherbicidas/954b0416-031d-4764-a703-14d9b28b178e?version=1.0#page=139",
-      "scope": "Registrar condições ambientais de operação; não propõe limites, mistura ou dose."
-    },
-    {
-      "id": "V8-09",
-      "topic": 3,
-      "source": "EMBRAPA SOJA RS SC",
-      "a": "SOLO: TAXA DE INFILTRACAO",
-      "b": "REGISTRE ENXURRADA",
-      "reference": "Indicações técnicas para a cultura da soja no RS e SC, safras 2022/23 e 2023/24, seção 1.2, p. 13. Referência descritiva, não recomendação regional para o Paraná. https://www.embrapa.br/documents/1355291/77681724/Indica%C3%A7%C3%B5es%2BT%C3%A9cnicas%2Bpara%2Ba%2Bcultura%2Bda%2Bsoja%2Bno%2BRio%2BGrande%2Bdo%2BSul%2Be%2Bem%2BSanta%2BCatarina%2C%2Bsafras%2B2022-2023%2Be%2B2023-2024/59dc57b3-4122-de8a-1009-6f061aa8c47f#page=13",
-      "scope": "Observação de sinais de infiltração reduzida; sem prescrição de preparo."
-    },
-    {
       "id": "V8-10",
       "topic": 3,
       "source": "EMBRAPA SOJA RS SC",
@@ -115,78 +69,6 @@
       "scope": "Investigar distribuição e formato das raízes, sem diagnóstico automático."
     },
     {
-      "id": "V8-12",
-      "topic": 3,
-      "source": "EMBRAPA SOLO",
-      "a": "SOLO: COBERTURA FALHA",
-      "b": "REGISTRE AREAS EXPOSTAS",
-      "reference": "Embrapa Soja — Manejo adequado do solo pode reduzir perdas pelo clima. https://www.embrapa.br/busca-de-noticias/-/noticia/18060626/manejo-adequado-do-solo-pode-reduzir-perdas-pelo-clima",
-      "scope": "Registrar cobertura e possíveis diferenças no talhão, sem indicação de intervenção."
-    },
-    {
-      "id": "V8-13",
-      "topic": 3,
-      "source": "EMBRAPA SOLO",
-      "a": "SOLO: RAIZES RASAS",
-      "b": "VERIFIQUE PROFUNDIDADE",
-      "reference": "Embrapa Soja, Ageitec — Identificação e monitoramento da compactação. https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/manejo-do-solo/compactacao-do-solo/identificacao-e-monitoramento",
-      "scope": "Investigar desenvolvimento e distribuição do sistema radicular."
-    },
-    {
-      "id": "V8-14",
-      "topic": 4,
-      "source": "EMBRAPA NODULACAO",
-      "a": "NODULOS: COR INTERNA",
-      "b": "REGISTRE FASE DA SOJA",
-      "reference": "Embrapa, Cerrado: correção do solo e adubação, 2ª edição, seção Como avaliar a nodulação, p. 116. https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/555355/1/Cerrado-Correcao-solo-adubacao-ed-02-8a-impressao-2017.pdf#page=118",
-      "scope": "Observação de nodulação; não prescreve inoculação nem fertilizante."
-    },
-    {
-      "id": "V8-15",
-      "topic": 4,
-      "source": "EMBRAPA SOJA 2019",
-      "a": "SOJA: PONTUACOES ESCURAS",
-      "b": "INSPECIONE VERSO DA FOLHA",
-      "reference": "Oliveira et al. (ed.), Soja: o produtor pergunta, a Embrapa responde. 2019, perguntas 325–326, p. 193. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1118408/2/500PERGUNTASSojaed012019.pdf#page=194",
-      "scope": "Investigação de sintomas, sem identificar patógeno automaticamente."
-    },
-    {
-      "id": "V8-16",
-      "topic": 4,
-      "source": "EMBRAPA AGUA",
-      "a": "SOJA: FOLHAS PEQUENAS",
-      "b": "INVESTIGUE FALTA DE AGUA",
-      "reference": "Embrapa Soja, Ageitec — Sintomas de falta de água (2021). https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/agua/sintomas-de-falta-de-agua",
-      "scope": "Sintomas inespecíficos; comparar condição hídrica e outras causas."
-    },
-    {
-      "id": "V8-17",
-      "topic": 4,
-      "source": "EMBRAPA AGUA",
-      "a": "SOJA: ENTRENOS CURTOS",
-      "b": "COMPARE FASE DA PLANTA",
-      "reference": "Embrapa Soja, Ageitec — Sintomas de falta de água (2021). https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/agua/sintomas-de-falta-de-agua",
-      "scope": "Comparar estágio fenológico e condições de crescimento."
-    },
-    {
-      "id": "V8-18",
-      "topic": 4,
-      "source": "EMBRAPA SOJA 2019",
-      "a": "SOJA: SINAIS DE FERRUGEM",
-      "b": "SOLICITE AVALIACAO TECNICA",
-      "reference": "Oliveira et al. (ed.), Soja: o produtor pergunta, a Embrapa responde. 2019, perguntas 325–326, p. 193. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1118408/2/500PERGUNTASSojaed012019.pdf#page=194",
-      "scope": "Suspeita não confirma doença; avaliação profissional."
-    },
-    {
-      "id": "V8-19",
-      "topic": 4,
-      "source": "EMBRAPA TEMPERATURA",
-      "a": "SOJA: FALHAS INICIAIS",
-      "b": "CONFIRA TEMP. DO SOLO",
-      "reference": "Embrapa Soja, Ageitec — Temperatura (2021). https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/temperatura",
-      "scope": "Consultar condição medida de solo e investigar outras causas."
-    },
-    {
       "id": "V8-20",
       "topic": 5,
       "source": "MAPA AGROFIT",
@@ -196,31 +78,148 @@
       "scope": "Consulta cadastral oficial; registro não substitui bula ou receituário."
     },
     {
-      "id": "V8-21",
-      "topic": 5,
-      "source": "MAPA AGROFIT",
-      "a": "AGROFIT: BUSCA POR MARCA",
-      "b": "CONFIRA O DOCUMENTO ATUAL",
-      "reference": "MAPA — Consulta pública aos registros AGROFIT, filtros por marca, ingrediente ativo, cultura e alvo e documentos do produto. https://www.gov.br/pt-br/servicos/apresentar-documentos-e-consultar-registros-de-agrotoxicos-no-agrofit",
-      "scope": "Verificar produto e documento oficiais; não recomenda produto."
+      "id": "DOC13-01-02",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: INVESTIGACAO INICIAL",
+      "b": "DANO NAO DEFINE A PERDA",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 4–5. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=4",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
     },
     {
-      "id": "V8-22",
+      "id": "DOC13-02-01",
       "topic": 5,
-      "source": "MAPA RNC",
-      "a": "RNC: CONFIRME CULTIVAR",
-      "b": "REGISTRE NOME E NUMERO",
-      "reference": "MAPA — Registro Nacional de Cultivares: consulta de cultivares, denominação, mantenedor e número de registro. https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
-      "scope": "Conferência cadastral da cultivar; não avalia desempenho."
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: HISTORICO DE PRODUTO",
+      "b": "CONFIRA ROTULO E REGISTRO",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 6–7, 9–10. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=5",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
     },
     {
-      "id": "V8-23",
+      "id": "DOC13-03-04",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: DADOS PULVERIZADOR",
+      "b": "CONFIRA CALIBRACAO ANOTADA",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 6–7, 9–10. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=5",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-05-01",
+      "topic": 3,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: SOLO E RESIDUOS",
+      "b": "CONFIRA TEXTURA DO SOLO",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 7–8, 10. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=5",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-06-01",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: HISTORICO SOJA",
+      "b": "ANOTE CULTIVAR UTILIZADA",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 8–10. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=6",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-07-01",
+      "topic": 2,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: CLIMA DO EVENTO",
+      "b": "ANOTE CLIMA PRE-EVENTO",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 8–10. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=6",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-08-03",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: PADRAO DO DANO",
+      "b": "COMPARE LARGURA DAS FAIXAS",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 9–10. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=6",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-09-01",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: BORDAS E ENTORNO",
+      "b": "COMPARE PLANTAS NAS CERCAS",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 9–10. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=6",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-10-02",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: PLANTA TESTEMUNHA",
+      "b": "COMPARE FORMATO DAS RAIZES",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 9–13. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=6",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-11-01",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: FOLHAS DEFORMADAS",
+      "b": "OBSERVE NERVURA ENCURTADA",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 14–15. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=9",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-12-02",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: RAIZ E HIPOCOTILO",
+      "b": "ANOTE HIPOCOTILO GROSSO",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 16–17. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=10",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-16-02",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: CLOROSE PRIMARIAS",
+      "b": "ANOTE AVANCO A NECROSE",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 22–23. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=13",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-25-01",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: MURCHA E COR ESCURA",
+      "b": "OBSERVE PERDA DE TURGOR",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 42–43. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=23",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-26-01",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "FITO: CAULE DEFORMADO",
+      "b": "ANOTE CURVATURA DO CAULE",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 44–45. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=24",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-28-01",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "SOJA: OUTRAS CAUSAS",
+      "b": "CONFIRA INSETOS E DOENCAS",
+      "reference": "Gazziero e Neumaier, Embrapa Documentos 13, 1985, páginas impressas 48–51. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=26",
+      "scope": "Lembrete original de investigação de sinais, não diagnóstico de produto ou grupo. Fonte histórica (1985). Sem prescrição, dose recomendada, indicação de uso, garantia de recuperação ou relação causal. Não inferir registro atual."
+    },
+    {
+      "id": "DOC13-REG-01",
       "topic": 5,
-      "source": "MAPA RNC",
-      "a": "RNC: CONFIRA MANTENEDOR",
-      "b": "REGISTRO NAO E ADAPTACAO",
-      "reference": "MAPA — Registro Nacional de Cultivares: consulta de cultivares, denominação, mantenedor e número de registro. https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
-      "scope": "Cadastro não comprova adaptação e desempenho no talhão."
+      "source": "ANVISA",
+      "a": "PARAQUATE: PROIBIDO",
+      "b": "CONSULTE FONTE OFICIAL",
+      "reference": "Anvisa, monografia excluída P01. https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/agrotoxicos/monografias/monografias-excluidas/p01-paraquate-monografia-excluida.pdf",
+      "scope": "Alerta cadastral sobre proibição brasileira; não recomenda aquisição ou aplicação."
     }
   ]
 }
