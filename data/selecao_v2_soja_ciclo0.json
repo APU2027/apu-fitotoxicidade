@@ -1,0 +1,233 @@
+{
+  "version": 9,
+  "cultura_selecionada": "soja",
+  "ciclo": 0,
+  "technical_review": {
+    "status": "pending",
+    "note": "Proposta informativa para avaliacao; sem assinatura digital ou aprovacao tecnica; nao publicar automaticamente."
+  },
+  "validation": {
+    "count": 24,
+    "body_bytes_ascii": 1542,
+    "max_body_bytes": 3072,
+    "assinatura": "ausente"
+  },
+  "rules": [
+    {
+      "id": "F14",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "COMPARE PLANTAS DA AREA",
+      "b": "REGISTRE AREA TESTEMUNHA",
+      "reference": "Embrapa Documentos 13 (1985), PDF p. 6-8.",
+      "scope": "Orientação de investigação. Diferenças observadas não demonstram causalidade."
+    },
+    {
+      "id": "V8-06",
+      "topic": 2,
+      "source": "EMBRAPA HERBICIDAS",
+      "a": "MECA VENTO NO TALHAO",
+      "b": "ANOTE DIRECAO E HORARIO",
+      "reference": "Embrapa, Como funcionam os herbicidas, seção sobre deriva e condições meteorológicas, página 139 do PDF. https://www.embrapa.br/documents/1355291/12492345/Como%2Bfuncionam%2Bos%2Bherbicidas/954b0416-031d-4764-a703-14d9b28b178e?version=1.0#page=139",
+      "scope": "Registro meteorológico; não fornece velocidade segura ou autoriza operação."
+    },
+    {
+      "id": "V8-07",
+      "topic": 2,
+      "source": "EMBRAPA HERBICIDAS",
+      "a": "DERIVA: VEJA O ENTORNO",
+      "b": "REGISTRE DANOS E VENTO",
+      "reference": "Embrapa, Como funcionam os herbicidas, seção sobre deriva e condições meteorológicas, página 139 do PDF. https://www.embrapa.br/documents/1355291/12492345/Como%2Bfuncionam%2Bos%2Bherbicidas/954b0416-031d-4764-a703-14d9b28b178e?version=1.0#page=139",
+      "scope": "Investigação contextual, não atribui causalidade a um produto."
+    },
+    {
+      "id": "V8-10",
+      "topic": 3,
+      "source": "EMBRAPA SOJA RS SC",
+      "a": "SOLO: AGUA EMPOCADA",
+      "b": "MAPEIE TRECHOS AFETADOS",
+      "reference": "Indicações técnicas para a cultura da soja no RS e SC, safras 2022/23 e 2023/24, seção 1.2, p. 13. Referência descritiva, não recomendação regional para o Paraná. https://www.embrapa.br/documents/1355291/77681724/Indica%C3%A7%C3%B5es%2BT%C3%A9cnicas%2Bpara%2Ba%2Bcultura%2Bda%2Bsoja%2Bno%2BRio%2BGrande%2Bdo%2BSul%2Be%2Bem%2BSanta%2BCatarina%2C%2Bsafras%2B2022-2023%2Be%2B2023-2024/59dc57b3-4122-de8a-1009-6f061aa8c47f#page=13",
+      "scope": "Investigar drenagem e variabilidade; sem inferir causa única."
+    },
+    {
+      "id": "V8-11",
+      "topic": 3,
+      "source": "EMBRAPA SOLO",
+      "a": "SOLO: RAIZES DEFORMADAS",
+      "b": "COMPARE CAMADAS DO SOLO",
+      "reference": "Embrapa Soja, Ageitec — Identificação e monitoramento da compactação. https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/manejo-do-solo/compactacao-do-solo/identificacao-e-monitoramento",
+      "scope": "Investigar distribuição e formato das raízes, sem diagnóstico automático."
+    },
+    {
+      "id": "V8-12",
+      "topic": 3,
+      "source": "EMBRAPA SOLO",
+      "a": "SOLO: COBERTURA FALHA",
+      "b": "REGISTRE AREAS EXPOSTAS",
+      "reference": "Embrapa Soja — Manejo adequado do solo pode reduzir perdas pelo clima. https://www.embrapa.br/busca-de-noticias/-/noticia/18060626/manejo-adequado-do-solo-pode-reduzir-perdas-pelo-clima",
+      "scope": "Registrar cobertura e possíveis diferenças no talhão, sem indicação de intervenção."
+    },
+    {
+      "id": "V8-20",
+      "topic": 5,
+      "source": "MAPA AGROFIT",
+      "a": "AGROFIT: CONSULTE REGISTRO",
+      "b": "CONFIRA CULTURA E ALVO",
+      "reference": "MAPA — Consulta pública aos registros AGROFIT, filtros por marca, ingrediente ativo, cultura e alvo e documentos do produto. https://www.gov.br/pt-br/servicos/apresentar-documentos-e-consultar-registros-de-agrotoxicos-no-agrofit",
+      "scope": "Consulta cadastral oficial; registro não substitui bula ou receituário."
+    },
+    {
+      "id": "V8-22",
+      "topic": 5,
+      "source": "MAPA RNC",
+      "a": "RNC: CONFIRME CULTIVAR",
+      "b": "REGISTRE NOME E NUMERO",
+      "reference": "MAPA — Registro Nacional de Cultivares: consulta de cultivares, denominação, mantenedor e número de registro. https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
+      "scope": "Conferência cadastral da cultivar; não avalia desempenho."
+    },
+    {
+      "id": "V2-T06-01",
+      "topic": 1,
+      "source": "EMBRAPA TEMPERATURA",
+      "a": "SOJA: FIM DE CICLO",
+      "b": "ANOTE CALOR NO FINAL",
+      "reference": "https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/temperatura",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T27-01",
+      "topic": 4,
+      "source": "EMBRAPA DOENCAS",
+      "a": "SOJA: LESOES NA HASTE",
+      "b": "ANOTE PECIOLOS ESCURECIDOS",
+      "reference": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/98522/1/Manual-de-identificacao-de-pragas-e-doencas-da-soja.pdf#page=70",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "LIB-03",
+      "topic": 4,
+      "source": "EMBRAPA DANINHAS",
+      "a": "BUVA: AREA INFESTADA",
+      "b": "REGISTRE PONTOS NO MAPA",
+      "reference": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1092338/1/doc222.pdf#page=47",
+      "scope": "Mapeamento de plantas suspeitas, sem inferir espécie ou resistência."
+    },
+    {
+      "id": "V2-T02-01",
+      "topic": 4,
+      "source": "EMBRAPA PLANTIO",
+      "a": "SOJA: EMERGENCIA",
+      "b": "CONTE PLANTAS NA LINHA",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/instalacao-da-lavoura/aspectos-a-serem-considerados",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T24-01",
+      "topic": 4,
+      "source": "EMBRAPA DOENCAS",
+      "a": "SOJA: MANCHAS CIRCULARES",
+      "b": "OBSERVE ANEIS NA MANCHA",
+      "reference": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/98522/1/Manual-de-identificacao-de-pragas-e-doencas-da-soja.pdf#page=70",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T55-01",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "DIAGNOSTICO: OUTRAS CAUSAS",
+      "b": "CONFIRA HISTORICO DE CHUVA",
+      "reference": "https://www.infoteca.cnptia.embrapa.br/bitstream/doc/447406/1/Doc13.pdf#page=26",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T29-01",
+      "topic": 4,
+      "source": "EMBRAPA NEMATOIDES",
+      "a": "SOJA: LESOES RADICULARES",
+      "b": "OBSERVE RAIZES ESCURAS",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/doencas-da-soja/doencas-causadas-por-nematoides/nematoide-das-lesoes",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T23-01",
+      "topic": 4,
+      "source": "EMBRAPA FERRUGEM",
+      "a": "SOJA: SUSPEITA FERRUGEM",
+      "b": "OBSERVE FOLHAS INFERIORES",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/doencas-da-soja/doencas-causadas-por-fungos/ferrugem",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T21-01",
+      "topic": 4,
+      "source": "EMBRAPA MIP",
+      "a": "SUSPEITA DE MOSCA-BRANCA",
+      "b": "OBSERVE FACE INFERIOR",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/manejo-integrado-de-pragas/pragas/pragas-que-atacam-folhas",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T28-01",
+      "topic": 4,
+      "source": "EMBRAPA NEMATOIDES",
+      "a": "SOJA: RAIZES COM GALHAS",
+      "b": "OBSERVE FORMA DAS GALHAS",
+      "reference": "https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/doencas-da-soja/doencas-causadas-por-nematoides/nematoides-de-galhas",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T03-01",
+      "topic": 1,
+      "source": "EMBRAPA PLANTIO",
+      "a": "SOJA: TEMP. NO PLANTIO",
+      "b": "ANOTE MEDICAO NO SULCO",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/instalacao-da-lavoura/aspectos-a-serem-considerados",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T13-01",
+      "topic": 4,
+      "source": "EMBRAPA NODULACAO",
+      "a": "SOJA: INOCULACAO",
+      "b": "CONFIRA LOTE DO INOCULANTE",
+      "reference": "https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/inoculacao-e-inoculante",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T14-01",
+      "topic": 4,
+      "source": "EMBRAPA NUTRICAO",
+      "a": "FOLHAS: INVEST. NUTRICAO",
+      "b": "COMPARE FOLHAS VELHAS",
+      "reference": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/691116/1/doc052005fertilidademiriam.pdf#page=10",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T54-01",
+      "topic": 5,
+      "source": "MAPA RNC",
+      "a": "MAPA: CONSULTA RNC",
+      "b": "ANOTE DENOMINACAO",
+      "reference": "https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T09-01",
+      "topic": 3,
+      "source": "EMBRAPA SOLO",
+      "a": "SOLO: APOS CHUVA",
+      "b": "ANOTE DURACAO DAS POCAS",
+      "reference": "https://www.embrapa.br/documents/1355291/77681724/Indica%C3%A7%C3%B5es%2BT%C3%A9cnicas%2Bpara%2Ba%2Bcultura%2Bda%2Bsoja%2Bno%2BRio%2BGrande%2Bdo%2BSul%2Be%2Bem%2BSanta%2BCatarina%2C%2Bsafras%2B2022-2023%2Be%2B2023-2024/59dc57b3-4122-de8a-1009-6f061aa8c47f#page=13",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    },
+    {
+      "id": "V2-T56-01",
+      "topic": 2,
+      "source": "EMBRAPA HERBICIDAS",
+      "a": "DERIVA: CONTEXTO AMBIENTAL",
+      "b": "ANOTE RUMO DO VENTO",
+      "reference": "https://www.embrapa.br/documents/1355291/12492345/Como%20funcionam%20os%20herbicidas/954b0416-031d-4764-a703-14d9b28b178e#page=139",
+      "scope": "Lembrete de observação ou conferência documental, não diagnóstico. Não estabelece limiar, dose, tratamento, autorização de operação ou recomendação de cultivar."
+    }
+  ]
+}
