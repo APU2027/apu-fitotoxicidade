@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assina pacote revisado ou o conjunto informativo pessoal V8 explicitamente fixado."""
+"""Assina pacote revisado ou os conjuntos informativos pessoais V8/V9 explicitamente fixados."""
 import hashlib
 import json
 import os
@@ -50,13 +50,15 @@ def validate(doc):
         if body != BOOTSTRAP:
             raise ValueError('Pacote inicial nao corresponde ao conhecimento embarcado')
     elif review.get('status') == 'personal_informational':
-        # Excecao estrita e transparente: apenas o conjunto V8 informativo autorizado.
+        # Excecao estrita e transparente: somente os conjuntos V8/V9 autorizados.
         # Nao altera a exigencia de revisao profissional para outras regras/versoes.
         # O hash inclui IDs, temas, fontes, textos, referencias e escopo.
         packed = json.dumps(rules, sort_keys=True, ensure_ascii=True,
                             separators=(',', ':')).encode('ascii')
-        if version != 8 or hashlib.sha256(packed).hexdigest() != '09a8f9e306b51070188696773c75e1daf4c4b016e2f3e210a44288ba35d80f60':
-            raise ValueError('Uso pessoal limitado ao conjunto informativo V8 autorizado')
+        allowed = {8: '09a8f9e306b51070188696773c75e1daf4c4b016e2f3e210a44288ba35d80f60',
+                   9: 'e1552d6adb9c58984fba6b2e41e8db6382c2ad8cc173b7b2927a725cd45422a9'}
+        if hashlib.sha256(packed).hexdigest() != allowed.get(version):
+            raise ValueError('Uso pessoal limitado aos conjuntos informativos V8/V9 autorizados')
     elif review.get('status') != 'approved' or not review.get('reviewer') or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',review.get('date','')):
         raise ValueError('Revisao tecnica obrigatoria antes de publicar')
     return version,body
