@@ -32,3 +32,19 @@ Os scripts antigos de geração local não são necessários para a chave atual.
 Não substitua o segredo de assinatura ou gere outra chave sem reconfigurar o firmware.
 Nunca publique chave privada, escalar privado, senha, token, firmware com coordenadas
 ou dados particulares de campo. Restrinja o acesso de escrita ao repositório.
+
+## Exceção estritamente informativa de uso pessoal — V8
+
+O proprietário autorizou a V8 de uso pessoal exclusivamente para observações de
+campo e consultas cadastrais, sem revisão agronômica profissional. 
+O status é `personal_informational`, não `approved`.
+O assinador fixa o hash de todas as regras V8, incl. textos, tema, fontes,
+referências e escopo, e recusa qualquer alteração/versionamento nessa modalidade.
+A exigência de revisão profissional permanece para novas orientações técnicas.
+Não há prescrição, diagnóstico, dose, mistura ou autorização de pulverização.
+A assinatura digital ECDSA e a verificação no ESP32 permanecem intactas.
+A base publicada no GitHub é pública; não inserir dados privados de talhão.
+A proposta permanece em `data/proposta_v8_fontes_publicas.json`.
+O arquivo de entrada `data/pacote_aprovado.json` contém o status real,
+sem declaração de revisão profissional. A etapa de assinatura e a publicação
+do feed assinado continuam manuais e separadas.
