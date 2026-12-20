@@ -1,0 +1,248 @@
+{
+  "version": 9,
+  "technical_review": {
+    "status": "pending",
+    "note": "Seleção preliminar de mensagens educacionais e de observação. Não assinada, não aprovada por responsável técnico, não substitui avaliação agronômica e não destinada à publicação automática. A V8 continua intacta."
+  },
+  "biblioteca": "data/biblioteca_conhecimento_v1.json",
+  "criterios": "Preservar 14 mensagens de V8, inclusive a regra F14 original; selecionar 10 novos textos de observação, abrangendo daninhas, pragas, nematoides, milho, feijão e aveia. Sem doses, tratamento, recomendação de produto, limiares operacionais ou diagnósticos. Nas culturas alternativas, as mensagens são lembretes genéricos, pois o firmware não detecta a cultura presente.",
+  "validation": {
+    "count": 24,
+    "unique_ids": 24,
+    "body_bytes_ascii": 1551,
+    "maximum_body_bytes": 3072,
+    "maximum_rules": 24,
+    "maximum_lengths": {
+      "source": 19,
+      "a": 26,
+      "b": 26
+    },
+    "topics": {
+      "0": 0,
+      "1": 4,
+      "2": 3,
+      "3": 3,
+      "4": 12,
+      "5": 2
+    },
+    "signature": "não gerada; seleção não publicável no feed"
+  },
+  "rules": [
+    {
+      "id": "F14",
+      "topic": 4,
+      "source": "EMBRAPA DOC13",
+      "a": "COMPARE PLANTAS DA AREA",
+      "b": "REGISTRE AREA TESTEMUNHA",
+      "reference": "Embrapa Documentos 13 (1985), PDF p. 6-8.",
+      "scope": "Orientação de investigação. Diferenças observadas não demonstram causalidade."
+    },
+    {
+      "id": "V8-01",
+      "topic": 1,
+      "source": "EMBRAPA AGUA",
+      "a": "SOJA: ENCHIMENTO DE GRAO",
+      "b": "REGISTRE PERIODOS SECOS",
+      "reference": "Embrapa Soja, Ageitec — Sintomas de falta de água (2021). https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/agua/sintomas-de-falta-de-agua",
+      "scope": "Investigar disponibilidade hídrica no estágio reprodutivo; não infere perda."
+    },
+    {
+      "id": "V8-02",
+      "topic": 1,
+      "source": "EMBRAPA TEMPERATURA",
+      "a": "SOJA: CALOR NA EMERGENCIA",
+      "b": "OBSERVE PLANTAS TOMBADAS",
+      "reference": "Embrapa Soja, Ageitec — Temperatura (2021). https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/temperatura",
+      "scope": "Investigar condição térmica e sintomas; confirmar outras causas."
+    },
+    {
+      "id": "V8-04",
+      "topic": 1,
+      "source": "EMBRAPA SOJA 2019",
+      "a": "SOJA: ORVALHO NAS FOLHAS",
+      "b": "REGISTRE O MOLHAMENTO",
+      "reference": "Oliveira et al. (ed.), Soja: o produtor pergunta, a Embrapa responde. 2019, perguntas 325–326, p. 193. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1118408/2/500PERGUNTASSojaed012019.pdf#page=194",
+      "scope": "Observação de molhamento real em campo; não calcula risco de ferrugem."
+    },
+    {
+      "id": "V8-05",
+      "topic": 1,
+      "source": "EMBRAPA AGUA",
+      "a": "SOJA: ESTRESSE HIDRICO",
+      "b": "REGISTRE A FASE CULTURAL",
+      "reference": "Embrapa Soja, Ageitec — Sintomas de falta de água (2021). https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/pre-producao/caracteristicas-da-especie-e-relacoes-com-o-ambiente/exigencias-climaticas/agua/sintomas-de-falta-de-agua",
+      "scope": "Relacionar observações à fase, intensidade e duração do estresse."
+    },
+    {
+      "id": "V8-06",
+      "topic": 2,
+      "source": "EMBRAPA HERBICIDAS",
+      "a": "MECA VENTO NO TALHAO",
+      "b": "ANOTE DIRECAO E HORARIO",
+      "reference": "Embrapa, Como funcionam os herbicidas, seção sobre deriva e condições meteorológicas, página 139 do PDF. https://www.embrapa.br/documents/1355291/12492345/Como%2Bfuncionam%2Bos%2Bherbicidas/954b0416-031d-4764-a703-14d9b28b178e?version=1.0#page=139",
+      "scope": "Registro meteorológico; não fornece velocidade segura ou autoriza operação."
+    },
+    {
+      "id": "V8-07",
+      "topic": 2,
+      "source": "EMBRAPA HERBICIDAS",
+      "a": "DERIVA: VEJA O ENTORNO",
+      "b": "REGISTRE DANOS E VENTO",
+      "reference": "Embrapa, Como funcionam os herbicidas, seção sobre deriva e condições meteorológicas, página 139 do PDF. https://www.embrapa.br/documents/1355291/12492345/Como%2Bfuncionam%2Bos%2Bherbicidas/954b0416-031d-4764-a703-14d9b28b178e?version=1.0#page=139",
+      "scope": "Investigação contextual, não atribui causalidade a um produto."
+    },
+    {
+      "id": "V8-08",
+      "topic": 2,
+      "source": "EMBRAPA HERBICIDAS",
+      "a": "UMIDADE E TEMPERATURA",
+      "b": "REGISTRE DURANTE OPERACAO",
+      "reference": "Embrapa, Como funcionam os herbicidas, seção sobre deriva e condições meteorológicas, página 139 do PDF. https://www.embrapa.br/documents/1355291/12492345/Como%2Bfuncionam%2Bos%2Bherbicidas/954b0416-031d-4764-a703-14d9b28b178e?version=1.0#page=139",
+      "scope": "Registrar condições ambientais de operação; não propõe limites, mistura ou dose."
+    },
+    {
+      "id": "V8-10",
+      "topic": 3,
+      "source": "EMBRAPA SOJA RS SC",
+      "a": "SOLO: AGUA EMPOCADA",
+      "b": "MAPEIE TRECHOS AFETADOS",
+      "reference": "Indicações técnicas para a cultura da soja no RS e SC, safras 2022/23 e 2023/24, seção 1.2, p. 13. Referência descritiva, não recomendação regional para o Paraná. https://www.embrapa.br/documents/1355291/77681724/Indica%C3%A7%C3%B5es%2BT%C3%A9cnicas%2Bpara%2Ba%2Bcultura%2Bda%2Bsoja%2Bno%2BRio%2BGrande%2Bdo%2BSul%2Be%2Bem%2BSanta%2BCatarina%2C%2Bsafras%2B2022-2023%2Be%2B2023-2024/59dc57b3-4122-de8a-1009-6f061aa8c47f#page=13",
+      "scope": "Investigar drenagem e variabilidade; sem inferir causa única."
+    },
+    {
+      "id": "V8-11",
+      "topic": 3,
+      "source": "EMBRAPA SOLO",
+      "a": "SOLO: RAIZES DEFORMADAS",
+      "b": "COMPARE CAMADAS DO SOLO",
+      "reference": "Embrapa Soja, Ageitec — Identificação e monitoramento da compactação. https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/manejo-do-solo/compactacao-do-solo/identificacao-e-monitoramento",
+      "scope": "Investigar distribuição e formato das raízes, sem diagnóstico automático."
+    },
+    {
+      "id": "V8-12",
+      "topic": 3,
+      "source": "EMBRAPA SOLO",
+      "a": "SOLO: COBERTURA FALHA",
+      "b": "REGISTRE AREAS EXPOSTAS",
+      "reference": "Embrapa Soja — Manejo adequado do solo pode reduzir perdas pelo clima. https://www.embrapa.br/busca-de-noticias/-/noticia/18060626/manejo-adequado-do-solo-pode-reduzir-perdas-pelo-clima",
+      "scope": "Registrar cobertura e possíveis diferenças no talhão, sem indicação de intervenção."
+    },
+    {
+      "id": "V8-18",
+      "topic": 4,
+      "source": "EMBRAPA SOJA 2019",
+      "a": "SOJA: SINAIS DE FERRUGEM",
+      "b": "SOLICITE AVALIACAO TECNICA",
+      "reference": "Oliveira et al. (ed.), Soja: o produtor pergunta, a Embrapa responde. 2019, perguntas 325–326, p. 193. https://www.infoteca.cnptia.embrapa.br/bitstream/doc/1118408/2/500PERGUNTASSojaed012019.pdf#page=194",
+      "scope": "Suspeita não confirma doença; avaliação profissional."
+    },
+    {
+      "id": "V8-20",
+      "topic": 5,
+      "source": "MAPA AGROFIT",
+      "a": "AGROFIT: CONSULTE REGISTRO",
+      "b": "CONFIRA CULTURA E ALVO",
+      "reference": "MAPA — Consulta pública aos registros AGROFIT, filtros por marca, ingrediente ativo, cultura e alvo e documentos do produto. https://www.gov.br/pt-br/servicos/apresentar-documentos-e-consultar-registros-de-agrotoxicos-no-agrofit",
+      "scope": "Consulta cadastral oficial; registro não substitui bula ou receituário."
+    },
+    {
+      "id": "V8-22",
+      "topic": 5,
+      "source": "MAPA RNC",
+      "a": "RNC: CONFIRME CULTIVAR",
+      "b": "REGISTRE NOME E NUMERO",
+      "reference": "MAPA — Registro Nacional de Cultivares: consulta de cultivares, denominação, mantenedor e número de registro. https://sistemas.agricultura.gov.br/snpc/cultivarweb/cultivares_registradas.php",
+      "scope": "Conferência cadastral da cultivar; não avalia desempenho."
+    },
+    {
+      "id": "LIB-01",
+      "topic": 4,
+      "source": "EMBRAPA MILHO",
+      "a": "MILHO TIGUERA NA SOJA",
+      "b": "MAPEIE PLANTAS VOLUNTARIAS",
+      "reference": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1129511/1/Charles-Guia-Boas-Praticas-Cigarinha-do-Milho.pdf#page=17",
+      "scope": "Registrar ocorrência de milho espontâneo entre culturas, sem recomendar eliminação ou produto."
+    },
+    {
+      "id": "LIB-02",
+      "topic": 4,
+      "source": "EMBRAPA FERRUGEM",
+      "a": "SOJA FORA DA SAFRA",
+      "b": "ANOTE PLANTAS TIGUERAS",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/doencas-da-soja/doencas-causadas-por-fungos/ferrugem",
+      "scope": "Presença de soja voluntária merece registro; não identifica ferrugem."
+    },
+    {
+      "id": "LIB-03",
+      "topic": 4,
+      "source": "EMBRAPA DANINHAS",
+      "a": "BUVA: AREA INFESTADA",
+      "b": "REGISTRE PONTOS NO MAPA",
+      "reference": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1092338/1/doc222.pdf#page=47",
+      "scope": "Mapeamento de plantas suspeitas, sem inferir espécie ou resistência."
+    },
+    {
+      "id": "LIB-04",
+      "topic": 4,
+      "source": "EMBRAPA DANINHAS",
+      "a": "SUSPEITA CAPIM-AMARGOSO",
+      "b": "FOTOGRAFE PARA CONFERIR",
+      "reference": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1092338/1/doc222.pdf#page=47",
+      "scope": "Documentação visual para posterior identificação, sem indicação de controle."
+    },
+    {
+      "id": "LIB-05",
+      "topic": 4,
+      "source": "EMBRAPA MIP",
+      "a": "SOJA: LAGARTAS",
+      "b": "REGISTRE AMOSTRAS",
+      "reference": "https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/manejo-integrado-de-pragas/monitoramento-da-lavoura",
+      "scope": "Anotar observações das amostras; não determina nível de ação."
+    },
+    {
+      "id": "LIB-08",
+      "topic": 4,
+      "source": "EMBRAPA MIP",
+      "a": "SOJA: INSETOS BENEFICOS",
+      "b": "ANOTE OS OBSERVADOS",
+      "reference": "https://www.embrapa.br/en/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/manejo-integrado-de-pragas/monitoramento-da-lavoura",
+      "scope": "Registro de organismos potencialmente benéficos; confirmar identificação."
+    },
+    {
+      "id": "LIB-11",
+      "topic": 4,
+      "source": "EMBRAPA NEMATOIDES",
+      "a": "SUSPEITA DE NEMATOIDE",
+      "b": "CONFIRME COM LABORATORIO",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/soja/producao/doencas-da-soja/doencas-causadas-por-nematoides/nematoide-das-lesoes",
+      "scope": "Encaminhar suspeita a análise qualificada; não prescreve manejo."
+    },
+    {
+      "id": "LIB-12",
+      "topic": 4,
+      "source": "EMBRAPA MILHO",
+      "a": "MILHO: FOLHAS RASPADAS",
+      "b": "REGISTRE DANOS VISIVEIS",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/milho/producao/pragas-e-doencas/pragas/pragas-da-fase-vegetativa-e-reprodutiva",
+      "scope": "Sinal visual que merece investigação; não confirma lagarta."
+    },
+    {
+      "id": "LIB-15",
+      "topic": 4,
+      "source": "EMBRAPA FEIJAO",
+      "a": "FEIJAO: LESOES NAS VAGENS",
+      "b": "REGISTRE PONTOS AFETADOS",
+      "reference": "https://www.embrapa.br/web/agencia-de-informacao-tecnologica/cultivos/feijao/producao/doencas/doencas-fungicas/doencas-fungicas-da-parte-aerea",
+      "scope": "Documentar lesões sem diagnosticar antracnose."
+    },
+    {
+      "id": "LIB-19",
+      "topic": 4,
+      "source": "EMBRAPA AVEIA",
+      "a": "AVEIA: MANCHAS ALARANJADAS",
+      "b": "FOTOGRAFE AS FOLHAS",
+      "reference": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/817757/1/ID5989.pdf#page=56",
+      "scope": "Sinais visuais não confirmam ferrugem; registrar para investigação."
+    }
+  ]
+}
