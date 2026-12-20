@@ -1,50 +1,16 @@
-# APU PREDICT — FITOTOXICIDADE: assinatura digital ativada
+# APU PREDICT — feed autenticado de fitotoxicidade
 
-A base científica embarcada contém 44 orientações para investigação. O pacote
-inicial remoto v6 reproduz uma orientação que já existe na base local.
-Não é diagnóstico, recomendação de mistura, dose ou autorização para pulverizar.
+## Pacote ativo
+- V9 — 24 mensagens informativas de uso pessoal. Publicado em 20/12/2026.
+- `data/fitotoxicidade.apu`: assinatura ECDSA P-256 / SHA-256 e corpo APUFIT1.
+- `data/chave_publica.pem`: mesma chave pública já incorporada ao INO; não houve rotação.
+- A consulta do ESP32 é feita a cada 24 h após consulta bem-sucedida e o dispositivo conserva a última base válida em LittleFS. Recebimento físico não foi verificado.
+- Verificação independente da assinatura V9 com a chave pública do INO: sucesso.
 
-## Status da ativação
+## Escopo da autorização
+O proprietário autorizou expressamente a V9 nos mesmos parâmetros da V8, exclusivamente para lembretes de observação e consultas cadastrais. Não houve revisão agronômica profissional; não é receituário, diagnóstico, recomendação de produto, dose, mistura ou autorização de pulverização.
+O assinador permite `personal_informational` somente para as listas exatas V8 e V9, fixadas por hashes completos, incluindo IDs, temas, fontes, textos, referências e escopos. Qualquer outra versão ou alteração nessa modalidade é recusada. Para orientações técnicas, permanece a revisão profissional real, com responsável, data e status aprovado. Não declarar uma revisão inexistente.
 
-- Chave de assinatura ECDSA P-256 protegida no cofre GitHub Actions, como segredo.
-- Chave pública: `data/chave_publica.pem`.
-- Pacote autenticado: `data/fitotoxicidade.apu`.
-- O INO privado atualizado inclui a chave pública. Após compilar e gravar,
-  o ESP32 consulta o arquivo uma vez ao dia e conserva a última versão válida.
-- Workflow de assinatura somente leitura e acionamento manual, sem permissão de
-  alterar o repositório. A publicação do resultado é uma etapa separada.
-- A coleta de novos estudos e sua validação agronômica não é automática.
-
-## Atualizar conhecimento
-
-1. Preparar uma versão superior à atual em `data/pacote_aprovado.json`.
-   Usar até 24 regras adicionais. Incluir fonte, referência e escopo.
-   A revisão técnica por profissional é obrigatória: preencher data, revisor
-   e status `approved`. Não declarar revisão que não ocorreu.
-2. Executar o workflow **FITOTOXICIDADE - assinar e verificar** no ramo main.
-3. Verificar o resultado e publicar apenas a chave pública e o pacote assinado
-   (dois resultados públicos do workflow). Essa etapa exige acesso autorizado
-   de escrita ao repositório e pode ser feita pela interface ou por assistente.
-4. O ESP32 verifica assinatura e versão antes de salvar em LittleFS. Falha
-   de rede, chave diferente ou conteúdo inválido preservam a base anterior.
-
-Os scripts antigos de geração local não são necessários para a chave atual.
-Não substitua o segredo de assinatura ou gere outra chave sem reconfigurar o firmware.
-Nunca publique chave privada, escalar privado, senha, token, firmware com coordenadas
-ou dados particulares de campo. Restrinja o acesso de escrita ao repositório.
-
-## Exceção estritamente informativa de uso pessoal — V8
-
-O proprietário autorizou a V8 de uso pessoal exclusivamente para observações de
-campo e consultas cadastrais, sem revisão agronômica profissional. 
-O status é `personal_informational`, não `approved`.
-O assinador fixa o hash de todas as regras V8, incl. textos, tema, fontes,
-referências e escopo, e recusa qualquer alteração/versionamento nessa modalidade.
-A exigência de revisão profissional permanece para novas orientações técnicas.
-Não há prescrição, diagnóstico, dose, mistura ou autorização de pulverização.
-A assinatura digital ECDSA e a verificação no ESP32 permanecem intactas.
-A base publicada no GitHub é pública; não inserir dados privados de talhão.
-A proposta permanece em `data/proposta_v8_fontes_publicas.json`.
-O arquivo de entrada `data/pacote_aprovado.json` contém o status real,
-sem declaração de revisão profissional. A etapa de assinatura e a publicação
-do feed assinado continuam manuais e separadas.
+## Privacidade e atualizações
+A biblioteca completa e os scripts de seleção foram transferidos para um repositório separado privado do proprietário. Foram retirados da árvore atual deste repositório, mas commits públicos antigos podem preservar cópias. Este repositório precisa permanecer público porque o firmware consulta a URL sem autenticação; o feed e os metadados necessários à assinatura das suas 24 mensagens são públicos. Não inserir dados pessoais, coordenadas privadas, segredos ou detalhes de talhões.
+O cofre GitHub Actions preserva a chave privada. Nunca publicar ou substituir o segredo. O workflow manual assina e verifica, sem publicar automaticamente; após verificação independente, a publicação do feed é separada.
